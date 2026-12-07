@@ -1,0 +1,36 @@
+Automated Daily Report Bot
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop Dashboard
+Database: SQLite
+Reporting: HTML, CSV, PDF
+Automation: Daily scheduled execution
+
+Software features
+- Automated daily reports: Generate reports at a configured time every day.
+- CSV data import: Analyze sales, expenses, orders, and other business transactions.
+- KPI dashboard: Display revenue, expenses, profit, transaction count, and profit margin.
+- Daily comparisons: Compare today's results with the previous day.
+- Report generation: Export HTML, PDF, and CSV reports.
+- Email delivery: Send generated reports through an SMTP account.
+- Scheduling controls: Start and stop automatic report generation.
+- Report history: Store generated report records in SQLite.
+- Manual generation: Create reports instantly without waiting for the schedule.
+- Local processing: Keep business data on your computer unless you enable email delivery.
+- Error logging: Record processing and delivery failures.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Install the required package.
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash 
+python daily_report_bot.py
+
+Step 5: Select your CSV data file and output folder.
+Step 6: Configure the report time, such as 08:00, and choose your currency.
+Step 7: Click Run Now to generate a report immediately, or Start Scheduler to enable daily automation while the application is open.
